@@ -1,0 +1,10 @@
+DigiKey:
+
+https://www.digikey.com/en/products/detail/bourns-inc/SRP1265A-1R8M/6043660
+
+https://www.digikey.com/en/products/detail/vishay-dale/IHLP5050FDER1R8MA1/21410629
+
+JLCPCB:
+
+C7320545
+C1336184

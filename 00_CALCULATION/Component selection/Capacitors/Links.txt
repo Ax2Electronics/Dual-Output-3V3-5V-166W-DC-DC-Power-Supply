@@ -1,0 +1,14 @@
+DigiKey:
+
+https://www.digikey.com/en/products/detail/murata-electronics/GRM32EC72A106KE05L/7319245
+https://www.digikey.com/en/products/detail/chemi-con/EKYB101ELL331ML25S/4843830?s=N4IgjCBcoEwAwBYCcVQGMoDMCGAbAzgKYA0IA9lANogDMNcABAK0BiIAuqQA4AuUIAVQB2ASx4B5TAFlC2fAFcAToRABfVaRhUQAUQDSATQBCYOBHaqgA
+https://www.digikey.com/en/products/detail/chemi-con/APXF6R3ARA331MF61G/5822389
+https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21A226MQQNNNE/3886758
+
+
+JLCPCB:
+
+C576517
+C411329
+C133476
+C5674

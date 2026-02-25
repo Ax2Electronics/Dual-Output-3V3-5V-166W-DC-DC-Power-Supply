@@ -1,0 +1,7 @@
+DigiKey:
+
+https://www.digikey.com/en/products/detail/murata-electronics/NCP21XV103J03RA/588477
+
+JLCPCB:
+
+C73681

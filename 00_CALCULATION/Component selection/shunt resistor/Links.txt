@@ -1,0 +1,7 @@
+DigiKey:
+
+https://www.digikey.com/en/products/detail/te-connectivity-passive-product/TLR3A20KR0025FTDG/5584880
+
+JLCPCB:
+
+C2076183

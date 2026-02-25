@@ -1,0 +1,7 @@
+DigiKey:
+
+https://www.digikey.com/en/products/detail/infineon-technologies/IAUCN08S7L110ATMA1/25702026?s=N4IgTCBcDaIJIEECqBhAcgBgBwGUDsAMgIxEYAEIAugL5A
+
+JLCPCB:
+
+C43311523
